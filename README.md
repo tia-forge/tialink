@@ -1,5 +1,7 @@
 # TiaLink — TIA Portal MCP Gateway
 
+[![tia-forge/tialink MCP server](https://glama.ai/mcp/servers/tia-forge/tialink/badges/score.svg)](https://glama.ai/mcp/servers/tia-forge/tialink)
+
 **TiaLink** is a **TIA Portal MCP gateway** by [汇智网 (hubwiz.com)](https://www.hubwiz.com/).
 It lets any [MCP](https://modelcontextprotocol.io)-capable AI agent operate **Siemens TIA Portal** projects directly.
 
