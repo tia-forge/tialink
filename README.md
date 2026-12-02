@@ -21,6 +21,17 @@ TiaLink exposes Siemens TIA Portal capabilities as MCP tools, so an AI agent can
 
 In short: instead of getting a code snippet in a chat window, the agent operates a real TIA Portal project and reads the result back.
 
+### Quick facts
+
+| | |
+|---|---|
+| TIA Portal versions | V17 – V21 (V17 / V18 need TiaLink ≥ 1.6.0; V21 needs ≥ 1.5.0) |
+| Transport | MCP, Streamable HTTP (`/mcp`) with a Bearer token; stdio adapter included for hosts that only speak stdio |
+| Runs on | the same Windows machine as TIA Portal — Openness requires it |
+| Licence | commercial, closed source; the stdio adapter is MIT, the docs are CC BY 4.0 |
+| Covers | hardware & network, blocks (FB / FC / DB / UDT), SCL, SimaticML (incl. LAD) import, compile, PLCSIM download, read-back, ladder rendering, project knowledge graph |
+| Price | from ¥99 / month |
+
 ---
 
 ## How it works
@@ -160,7 +171,13 @@ Buy on the product page: after the WeChat Pay payment, the page immediately show
 
 ## Links
 
-- **Product page / buy**: https://tia.hubwiz.com/tia-link (WeChat Pay; the download link appears after payment)
+- **Product page / buy (Chinese)**: https://tia.hubwiz.com/tia-link — WeChat Pay; the download link appears after payment
+- **Product page (English)**: https://tia.hubwiz.com/tia-link/en
+- **What to install before you start**: https://tia.hubwiz.com/tia-link/what-to-install-to-operate-tia-portal — Windows, a licensed TIA Portal, the Siemens TIA Openness group
+- **Working on an existing (legacy) project**: https://tia.hubwiz.com/tia-link/how-to-understand-legacy-plc-program
+- **LadDoc — ladder diagrams rendered from a project**: https://tia.hubwiz.com/laddoc
+- **Cloud simulation — no local PLCSIM install**: https://tia.hubwiz.com/sim/
+- **The rest of the TIA Forge suite**: https://tia.hubwiz.com/tia-forge
 - **Publisher**: 汇智网 — https://www.hubwiz.com/
 
 ---
