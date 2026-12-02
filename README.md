@@ -21,6 +21,8 @@ TiaLink exposes Siemens TIA Portal capabilities as MCP tools, so an AI agent can
 
 In short: instead of getting a code snippet in a chat window, the agent operates a real TIA Portal project and reads the result back.
 
+![TiaLink: MCP client → MCP → TiaLink gateway → TIA Openness → TIA Portal, with read-back, ladder rendering, project knowledge graph and cloud simulation](docs/overview.png)
+
 ### Quick facts
 
 | | |
