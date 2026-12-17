@@ -18,6 +18,7 @@ The endpoint always ends in **`/mcp`** — `http://192.168.1.78:8080/mcp`, not t
 | Cursor | [cursor-mcp.json](./cursor-mcp.json) | `~/.cursor/mcp.json` (user) or `.cursor/mcp.json` (project) |
 | VS Code | [vscode-mcp.json](./vscode-mcp.json) | `.vscode/mcp.json`; prompts for the token and stores it in VS Code's secret storage |
 | Claude Desktop | [claude-desktop-config.json](./claude-desktop-config.json) | Desktop has no built-in HTTP transport, so it goes through the `mcp-remote` shim (needs Node.js) |
+| ZCode | [../zcode/](../zcode/) | Not a JSON config — install as a plugin from this repository's marketplace (see [README §One-click plugin](../README.md#one-click-plugin-for-zcode--claude-code)) |
 | Anything else | below | Any client that supports Streamable HTTP and a `Bearer` header works |
 
 ### Notes per client
