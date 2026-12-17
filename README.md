@@ -87,33 +87,6 @@ Configuration is by environment variable: `TIALINK_URL` (default
 `http://127.0.0.1:8080/mcp`), `TIALINK_TOKEN`, `TIALINK_TIMEOUT_MS` (default
 600000 — compile and download calls are slow on purpose).
 
-### One-click plugin for ZCode / Claude Code
-
-The repository is also a plugin marketplace with a ready-made `tialink` plugin
-(manifest, skill and MCP server in one package):
-
-```sh
-# ZCode CLI
-zcode plugins marketplace add https://github.com/tia-forge/tialink
-zcode plugins install tialink@tia-forge
-```
-
-In the ZCode desktop app: **Plugin Marketplace → Add → Add Plugin Marketplace**,
-paste `https://github.com/tia-forge/tialink`, then install **TiaLink — TIA Portal MCP gateway**.
-Claude Code can add the same repository as a plugin marketplace (`.claude-plugin/marketplace.json`).
-
-After installing, set two values in the plugin configuration:
-
-| Config | Meaning |
-|---|---|
-| `gateway_url` | The gateway's MCP endpoint, e.g. `http://127.0.0.1:8080/mcp` or the LAN address of the gateway machine |
-| `gateway_token` | The gateway's Bearer token, if one was configured; leave empty otherwise |
-
-Notes: the token is stored in the plugin configuration in plain text (local machine only).
-The plugin launches the stdio bridge with `npx tialink-mcp`, which needs **Node ≥ 18** on the
-machine running the agent. If `npx` fails to launch on Windows, change the MCP server command
-to `cmd` with args `["/c", "npx", "-y", "tialink-mcp"]`.
-
 ## Deployment
 
 - TiaLink runs on the **same Windows machine as TIA Portal** (Openness only runs where TIA Portal is installed).
