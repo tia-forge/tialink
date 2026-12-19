@@ -143,6 +143,17 @@ TiaLink is part of **TIA Forge**, a TIA Portal engineering agent suite by 汇智
 
 ---
 
+## Datasets (Hugging Face)
+
+Datasets published by the TiaLink team — recorded during real TIA Portal V19 compiles and S7-PLCSIM Advanced runs:
+
+- **[S7 SCL Execution Traces](https://huggingface.co/datasets/tia-forge/plc-scl-plcsim-traces)** — 52 stimulus/trace cases over 19 SCL `FUNCTION_BLOCK`s (TON / TOF / TONR / TP / CTU / CTUD / SR / step sequence / hysteresis / star-delta …), compiled in TIA Portal V19 (0 errors, 0 warnings) and executed on S7-PLCSIM Advanced, with ~150 ms output sampling. The execution-side companion to the compile diagnostics below.
+- **[S7 SCL Compile Diagnostics](https://huggingface.co/datasets/tia-forge/s7-scl-compile-diagnostics)** — 112 SCL sources with the TIA Portal V19 source-generator / compiler verdicts, plus a `repairs` config with 80 broken-to-fixed pairs.
+- **[PLCLab Exercise Bank](https://huggingface.co/datasets/tia-forge/plc-ladder-exercise-bank)** — 38 bilingual (zh/en) ladder-logic / Structured Text lessons, 105 quizzes and 121 acceptance-test criteria.
+- All three in one collection: **[TiaLink — PLC / industrial automation datasets](https://huggingface.co/datasets/tia-forge/tialink-plc-industrial-automation-datasets-6b265222814d3f2c2572897d)**
+
+---
+
 ## FAQ
 
 **What is TiaLink?**
